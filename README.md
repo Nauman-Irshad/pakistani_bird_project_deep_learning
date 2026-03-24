@@ -1,4 +1,4 @@
-# Pakistani Bird Species Classification
+# Pakistani Bird Species Classification dataset only no model code in it..
 
 Project overview: multi-class image classification for **261** consolidated bird species from Punjab–Islamabad survey literature (Sial, 2024; Bashir et al., 2025; Saleem et al., 2024), with baselines (Custom CNN), transfer learning (ResNet-50), and Vision Transformer (ViT-Base-16).
 
@@ -94,5 +94,4 @@ See `docs/EXPERIMENTAL_RESULTS.md` for tables and ASCII charts aligned with your
 4. Wah, C., et al. (2011). The Caltech-UCSD Birds-200-2011 Dataset. (CUB-200-2011.)
 
 ## License
-
-Dataset metadata and project documentation: **CC BY-NC-SA 4.0**.
+.
