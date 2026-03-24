@@ -1,0 +1,2 @@
+image_path,species_id,scientific_name,observer,date,time,gps,habitat,notes
+# Populate after field surveys; one row per annotated image.

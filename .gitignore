@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML checkpoints (large — add with Git LFS if needed)
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Training images (large — use scripts/sync_cub_images.py locally; see dataset/images/README.md)
+dataset/images/**/*.jpg
+dataset/images/**/*.jpeg
+dataset/images/**/*.png
+dataset/images/**/*.webp
+!dataset/images/README.md

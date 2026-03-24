@@ -1,0 +1,167 @@
+Common_Name,Scientific_Name,Order,Family,Location,Status,IUCN,Feeding
+Asian Green Bee-eater,Merops orientalis,Coraciiformes,Meropidae,Pakistan (widespread),Resident,LC,Insectivore
+Blue-tailed Bee-eater,Merops philippinus,Coraciiformes,Meropidae,"South Punjab, Sindh",Summer visitor,LC,Insectivore
+Common Myna,Acridotheres tristis,Passeriformes,Sturnidae,"Pakpattan, Islamabad, Punjab, Sindh",Resident,LC,Omnivore
+Bank Myna,Acridotheres ginginianus,Passeriformes,Sturnidae,"Punjab, Sindh corridor",Resident,LC,Omnivore
+House Crow,Corvus splendens,Passeriformes,Corvidae,"Pakpattan, Islamabad, South Punjab, urban",Resident,LC,Scavenger
+Large-billed Crow,Corvus macrorhynchos,Passeriformes,Corvidae,"Northern areas, foothills",Resident,LC,Omnivore
+House Sparrow,Passer domesticus,Passeriformes,Passeridae,Pakistan (widespread),Resident,LC,Granivore
+Eurasian Tree Sparrow,Passer montanus,Passeriformes,Passeridae,"Punjab, KPK",Resident,LC,Granivore
+Red-vented Bulbul,Pycnonotus cafer,Passeriformes,Pycnonotidae,"Islamabad, Punjab",Resident,LC,Omnivore
+White-eared Bulbul,Pycnonotus leucotis,Passeriformes,Pycnonotidae,"Balochistan, Sindh",Resident,LC,Omnivore
+Black Drongo,Dicrurus macrocercus,Passeriformes,Dicruridae,"Punjab, Sindh",Resident,LC,Insectivore
+Ashy Drongo,Dicrurus leucophaeus,Passeriformes,Dicruridae,Northern areas (summer),Breeding visitor,LC,Insectivore
+Oriental Magpie-Robin,Copsychus saularis,Passeriformes,Muscicapidae,"Punjab, gardens",Resident,LC,Insectivore
+Indian Robin,Copsychus fulicatus,Passeriformes,Muscicapidae,"Punjab, Sindh",Resident,LC,Insectivore
+Common Tailorbird,Orthotomus sutorius,Passeriformes,Cisticolidae,"Punjab, Islamabad",Resident,LC,Insectivore
+Purple Sunbird,Cinnyris asiaticus,Passeriformes,Nectariniidae,"Punjab, Sindh",Resident,LC,Nectarivore
+Purple-rumped Sunbird,Leptocoma zeylonica,Passeriformes,Nectariniidae,"Sindh, coastal",Resident,LC,Nectarivore
+Rose-ringed Parakeet,Psittacula krameri,Psittaciformes,Psittaculidae,Pakistan (widespread),Resident,LC,Granivore
+Alexandrine Parakeet,Psittacula eupatria,Psittaciformes,Psittaculidae,"Punjab, KPK",Resident,NT,Granivore
+Indian Peafowl,Pavo cristatus,Galliformes,Phasianidae,"Punjab, Sindh (Thar)",Resident,LC,Omnivore
+Grey Francolin,Ortygornis pondicerianus,Galliformes,Phasianidae,"Punjab, Sindh",Resident,LC,Omnivore
+Black Francolin,Francolinus francolinus,Galliformes,Phasianidae,"Punjab, plains",Resident,LC,Omnivore
+Chukar Partridge,Alectoris chukar,Galliformes,Phasianidae,"Northern Balochistan, hills",Resident,LC,Granivore
+See-see Partridge,Ammoperdix griseogularis,Galliformes,Phasianidae,Balochistan,Resident,LC,Granivore
+Rock Pigeon,Columba livia,Columbiformes,Columbidae,Pakistan (widespread),Resident,LC,Granivore
+Eurasian Collared Dove,Streptopelia decaocto,Columbiformes,Columbidae,Urban Pakistan,Resident,LC,Granivore
+Laughing Dove,Spilopelia senegalensis,Columbiformes,Columbidae,Dry plains,Resident,LC,Granivore
+Yellow-footed Green Pigeon,Treron phoenicopterus,Columbiformes,Columbidae,"Eastern Punjab, riverine",Resident,LC,Frugivore
+Asian Koel,Eudynamys scolopaceus,Cuculiformes,Cuculidae,"Punjab, Sindh",Breeding visitor,LC,Omnivore
+Common Cuckoo,Cuculus canorus,Cuculiformes,Cuculidae,Northern Pakistan (summer),Breeding visitor,LC,Insectivore
+Greater Coucal,Centropus sinensis,Cuculiformes,Centropodidae,"Punjab, Sindh",Resident,LC,Omnivore
+White-throated Kingfisher,Halcyon smyrnensis,Coraciiformes,Alcedinidae,Pakistan (widespread),Resident,LC,Carnivore
+Common Kingfisher,Alcedo atthis,Coraciiformes,Alcedinidae,"Wetlands, rivers",Resident,LC,Piscivore
+Pied Kingfisher,Ceryle rudis,Coraciiformes,Alcedinidae,Indus system,Resident,LC,Piscivore
+Indian Roller,Coracias benghalensis,Coraciiformes,Coraciidae,"Punjab, open country",Resident,LC,Insectivore
+Common Hoopoe,Upupa epops,Bucerotiformes,Upupidae,Pakistan (widespread),Resident / migrant,LC,Insectivore
+Cattle Egret,Bubulcus ibis,Pelecaniformes,Ardeidae,Agricultural areas,Resident,LC,Insectivore
+Little Egret,Egretta garzetta,Pelecaniformes,Ardeidae,Wetlands,Resident,LC,Piscivore
+Great Egret,Ardea alba,Pelecaniformes,Ardeidae,Wetlands,Resident / winter,LC,Piscivore
+Grey Heron,Ardea cinerea,Pelecaniformes,Ardeidae,Wetlands,Resident / winter,LC,Piscivore
+Black-crowned Night Heron,Nycticorax nycticorax,Pelecaniformes,Ardeidae,Wetlands,Resident,LC,Piscivore
+Indian Pond Heron,Ardeola grayii,Pelecaniformes,Ardeidae,"Punjab, Sindh",Resident,LC,Piscivore
+Black-headed Ibis,Threskiornis melanocephalus,Pelecaniformes,Threskiornithidae,Wetlands,Resident,NT,Carnivore
+Glossy Ibis,Plegadis falcinellus,Pelecaniformes,Threskiornithidae,Wetlands,Winter visitor,LC,Carnivore
+Greater Flamingo,Phoenicopterus roseus,Phoenicopteriformes,Phoenicopteridae,Coastal Sindh,Winter visitor,LC,Filter feeder
+Black-winged Stilt,Himantopus himantopus,Charadriiformes,Recurvirostridae,Wetlands,Resident / winter,LC,Insectivore
+Northern Lapwing,Vanellus vanellus,Charadriiformes,Charadriidae,Punjab floods,Winter visitor,LC,Insectivore
+Red-wattled Lapwing,Vanellus indicus,Charadriiformes,Charadriidae,Pakistan (widespread),Resident,LC,Insectivore
+Little Ringed Plover,Charadrius dubius,Charadriiformes,Charadriidae,Riverbanks,Resident / summer,LC,Insectivore
+Common Sandpiper,Actitis hypoleucos,Charadriiformes,Scolopacidae,"Rivers, wetlands",Winter visitor,LC,Insectivore
+Common Redshank,Tringa totanus,Charadriiformes,Scolopacidae,Wetlands,Winter visitor,LC,Carnivore
+Bar-headed Goose,Anser indicus,Anseriformes,Anatidae,Northern wetlands (winter),Winter visitor,LC,Herbivore
+Ruddy Shelduck,Tadorna ferruginea,Anseriformes,Anatidae,Wetlands,Winter visitor,LC,Herbivore
+Northern Shoveler,Spatula clypeata,Anseriformes,Anatidae,Wetlands,Winter visitor,LC,Omnivore
+Common Pochard,Aythya ferina,Anseriformes,Anatidae,Wetlands,Winter visitor,VU,Omnivore
+Mallard,Anas platyrhynchos,Anseriformes,Anatidae,Northern wetlands,Winter visitor,LC,Omnivore
+Indian Spot-billed Duck,Anas poecilorhyncha,Anseriformes,Anatidae,Wetlands,Resident / winter,LC,Omnivore
+Black Kite,Milvus migrans,Accipitriformes,Accipitridae,Pakistan (widespread),Resident,LC,Scavenger
+Steppe Eagle,Aquila nipalensis,Accipitriformes,Accipitridae,Open country,Winter visitor,EN,Carnivore
+Eurasian Sparrowhawk,Accipiter nisus,Accipitriformes,Accipitridae,Woodland,Winter visitor,LC,Carnivore
+Long-legged Buzzard,Buteo rufinus,Accipitriformes,Accipitridae,"Balochistan, hills",Resident / winter,LC,Carnivore
+Common Buzzard,Buteo buteo,Accipitriformes,Accipitridae,Open country,Winter visitor,LC,Carnivore
+Shikra,Accipiter badius,Accipitriformes,Accipitridae,Woodland,Resident,LC,Carnivore
+Bonelli's Eagle,Aquila fasciata,Accipitriformes,Accipitridae,Hills,Resident,LC,Carnivore
+Common Kestrel,Falco tinnunculus,Falconiformes,Falconidae,Open country,Resident / winter,LC,Carnivore
+Peregrine Falcon,Falco peregrinus,Falconiformes,Falconidae,"Cliffs, cities",Resident / winter,LC,Carnivore
+Little Grebe,Tachybaptus ruficollis,Podicipediformes,Podicipedidae,Wetlands,Resident,LC,Piscivore
+Great Cormorant,Phalacrocorax carbo,Suliformes,Phalacrocoracidae,Large wetlands,Resident / winter,LC,Piscivore
+Little Cormorant,Microcarbo niger,Suliformes,Phalacrocoracidae,Wetlands,Resident,LC,Piscivore
+Grey-headed Swamphen,Porphyrio poliocephalus,Gruiformes,Rallidae,Reedbeds,Resident,LC,Omnivore
+Common Moorhen,Gallinula chloropus,Gruiformes,Rallidae,Wetlands,Resident / winter,LC,Omnivore
+Brown-headed Gull,Chroicocephalus brunnicephalus,Charadriiformes,Laridae,Coastal Sindh,Winter visitor,LC,Piscivore
+Pallas's Gull,Ichthyaetus ichthyaetus,Charadriiformes,Laridae,Large rivers,Winter visitor,LC,Piscivore
+Common Tern,Sterna hirundo,Charadriiformes,Sternidae,"Rivers, coast",Summer / passage,LC,Piscivore
+Spotted Dove,Spilopelia chinensis,Columbiformes,Columbidae,"Punjab, Sindh",Resident,LC,Granivore
+Common Wood Pigeon,Columba palumbus,Columbiformes,Columbidae,Northern forests (winter),Winter visitor,LC,Granivore
+White-throated Fantail,Rhipidura albicollis,Passeriformes,Rhipiduridae,Northern areas,Resident,LC,Insectivore
+Grey Wagtail,Motacilla cinerea,Passeriformes,Motacillidae,Streams,Winter visitor,LC,Insectivore
+White Wagtail,Motacilla alba,Passeriformes,Motacillidae,Wet fields,Winter visitor,LC,Insectivore
+Citrine Wagtail,Motacilla citreola,Passeriformes,Motacillidae,Wetlands,Winter visitor,LC,Insectivore
+Richard's Pipit,Anthus richardi,Passeriformes,Motacillidae,Grassland,Winter visitor,LC,Insectivore
+Olive-backed Pipit,Anthus hodgsoni,Passeriformes,Motacillidae,Northern forests,Winter visitor,LC,Insectivore
+Common Chiffchaff,Phylloscopus collybita,Passeriformes,Phylloscopidae,"Woodland, scrub",Winter visitor,LC,Insectivore
+Greenish Warbler,Phylloscopus trochiloides,Passeriformes,Phylloscopidae,Northern areas (summer),Breeding visitor,LC,Insectivore
+Common Babbler,Turdoides caudata,Passeriformes,Leiothrichidae,Scrub,Resident,LC,Omnivore
+Jungle Babbler,Argya striata,Passeriformes,Leiothrichidae,Punjab,Resident,LC,Omnivore
+Rufous Treepie,Dendrocitta vagabunda,Passeriformes,Corvidae,Riverine forest,Resident,LC,Omnivore
+House Swift,Apus nipalensis,Apodiformes,Apodidae,Urban,Resident,LC,Insectivore
+Little Swift,Apus affinis,Apodiformes,Apodidae,Urban,Resident,LC,Insectivore
+Barn Swallow,Hirundo rustica,Passeriformes,Hirundinidae,Pakistan (breeding),Breeding visitor,LC,Insectivore
+Wire-tailed Swallow,Hirundo smithii,Passeriformes,Hirundinidae,Riverine,Resident,LC,Insectivore
+Red-rumped Swallow,Cecropis daurica,Passeriformes,Hirundinidae,Punjab,Resident,LC,Insectivore
+Crested Lark,Galerida cristata,Passeriformes,Alaudidae,Open plains,Resident,LC,Insectivore
+Greater Short-toed Lark,Calandrella brachydactyla,Passeriformes,Alaudidae,Balochistan,Winter visitor,LC,Insectivore
+Brown Rock Chat,Oenanthe fusca,Passeriformes,Muscicapidae,Balochistan,Resident,LC,Insectivore
+Brown Accentor,Prunella fulvescens,Passeriformes,Prunellidae,Northern areas,Resident,LC,Insectivore
+Blue Rock Thrush,Monticola solitarius,Passeriformes,Muscicapidae,Hills,Resident / winter,LC,Insectivore
+Song Thrush,Turdus philomelos,Passeriformes,Turdidae,Northern forests (winter),Winter visitor,LC,Omnivore
+Common Blackbird,Turdus merula,Passeriformes,Turdidae,Northern areas (winter),Winter visitor,LC,Omnivore
+Spotted Owlet,Athene brama,Strigiformes,Strigidae,"Punjab, trees",Resident,LC,Carnivore
+Little Owl,Athene noctua,Strigiformes,Strigidae,Balochistan,Resident,LC,Carnivore
+Long-eared Owl,Asio otus,Strigiformes,Strigidae,Northern forests,Winter visitor,LC,Carnivore
+Indian Nightjar,Caprimulgus asiaticus,Caprimulgiformes,Caprimulgidae,Open country,Resident,LC,Insectivore
+Alpine Swift,Tachymarptis melba,Apodiformes,Apodidae,Northern cliffs,Summer visitor,LC,Insectivore
+White-breasted Waterhen,Amaurornis phoenicurus,Gruiformes,Rallidae,Wetlands,Resident,LC,Omnivore
+Brown Crake,Zapornia akool,Gruiformes,Rallidae,Reedbeds,Resident,LC,Omnivore
+Barred Buttonquail,Turnix suscitator,Charadriiformes,Turnicidae,Grassland,Resident,LC,Insectivore
+Greater Painted-snipe,Rostratula benghalensis,Charadriiformes,Rostratulidae,Wetlands,Resident,LC,Insectivore
+Eurasian Thick-knee,Burhinus oedicnemus,Charadriiformes,Burhinidae,Dry plains,Resident / winter,LC,Insectivore
+Indian Courser,Cursorius coromandelicus,Charadriiformes,Glareolidae,Dry plains,Resident,LC,Insectivore
+Temminck's Stint,Calidris temminckii,Charadriiformes,Scolopacidae,Wetlands,Winter visitor,LC,Insectivore
+Little Stint,Calidris minuta,Charadriiformes,Scolopacidae,Wetlands,Winter visitor,LC,Insectivore
+Common Greenshank,Tringa nebularia,Charadriiformes,Scolopacidae,Wetlands,Winter visitor,LC,Carnivore
+Green Sandpiper,Tringa ochropus,Charadriiformes,Scolopacidae,Wetlands,Winter visitor,LC,Insectivore
+Pied Avocet,Recurvirostra avosetta,Charadriiformes,Recurvirostridae,Coastal / wetlands,Winter visitor,LC,Carnivore
+Eurasian Curlew,Numenius arquata,Charadriiformes,Scolopacidae,Coastal,Winter visitor,NT,Carnivore
+Whiskered Tern,Chlidonias hybrida,Charadriiformes,Laridae,Wetlands,Summer breeder,LC,Piscivore
+River Tern,Sterna aurantia,Charadriiformes,Sternidae,Large rivers,Resident,LC,Piscivore
+Gull-billed Tern,Gelochelidon nilotica,Charadriiformes,Laridae,Coastal,Resident / passage,LC,Piscivore
+White-bellied Drongo,Dicrurus caerulescens,Passeriformes,Dicruridae,Dry forest,Resident,LC,Insectivore
+Indian Golden Oriole,Oriolus kundoo,Passeriformes,Oriolidae,Riverine,Summer visitor,LC,Omnivore
+Black-rumped Flameback,Dinopium benghalense,Piciformes,Picidae,Woodland,Resident,LC,Insectivore
+Brown-fronted Woodpecker,Dendrocoptes auriceps,Piciformes,Picidae,Himalayan foothills,Resident,LC,Insectivore
+Syrian Woodpecker,Dendrocopos syriacus,Piciformes,Picidae,Northern areas,Resident,LC,Insectivore
+Cinereous Tit,Parus cinereus,Passeriformes,Paridae,Northern forests,Resident,LC,Insectivore
+Grey-headed Canary-flycatcher,Culicicapa ceylonensis,Passeriformes,Stenostiridae,Himalayan foothills,Summer visitor,LC,Insectivore
+Verditer Flycatcher,Eumyias thalassinus,Passeriformes,Muscicapidae,Northern areas (summer),Breeding visitor,LC,Insectivore
+Grey Bush Chat,Saxicola ferreus,Passeriformes,Muscicapidae,Northern scrub,Summer visitor,LC,Insectivore
+Pied Bush Chat,Saxicola caprata,Passeriformes,Muscicapidae,Open country,Resident,LC,Insectivore
+Isabelline Wheatear,Oenanthe isabellina,Passeriformes,Muscicapidae,Balochistan,Passage / winter,LC,Insectivore
+Desert Wheatear,Oenanthe deserti,Passeriformes,Muscicapidae,Desert,Winter visitor,LC,Insectivore
+Variable Wheatear,Oenanthe picata,Passeriformes,Muscicapidae,Balochistan,Resident / winter,LC,Insectivore
+White-capped Bunting,Emberiza stewarti,Passeriformes,Emberizidae,Northern scrub,Breeding visitor,LC,Granivore
+Black-headed Bunting,Emberiza melanocephala,Passeriformes,Emberizidae,Passage migrant,LC,Granivore,—
+House Bunting,Emberiza striolata,Passeriformes,Emberizidae,Balochistan,Resident,LC,Granivore
+Indian Silverbill,Euodice malabarica,Passeriformes,Estrildidae,Dry scrub,Resident,LC,Granivore
+Scaly-breasted Munia,Lonchura punctulata,Passeriformes,Estrildidae,Eastern Punjab,Resident,LC,Granivore
+Long-tailed Minivet,Pericrocotus ethologus,Passeriformes,Campephagidae,Northern forests,Summer visitor,LC,Insectivore
+Small Minivet,Pericrocotus cinnamomeus,Passeriformes,Campephagidae,Dry forest,Resident,LC,Insectivore
+Large Cuckooshrike,Coracina macei,Passeriformes,Campephagidae,Forest edge,Resident,LC,Insectivore
+White-bellied Minivet,Pericrocotus erythropygius,Passeriformes,Campephagidae,Thar scrub,Resident,LC,Insectivore
+Indian Grey Hornbill,Ocyceros birostris,Bucerotiformes,Bucerotidae,Punjab (eastern),Resident,LC,Frugivore
+Indian White-backed Vulture,Gyps bengalensis,Accipitriformes,Accipitridae,Pakistan (rare),Resident,CR,Scavenger
+Egyptian Vulture,Neophron percnopterus,Accipitriformes,Accipitridae,"Balochistan, cliffs",Resident / migrant,EN,Scavenger
+Griffon Vulture,Gyps fulvus,Accipitriformes,Accipitridae,Hills,Resident / winter,LC,Scavenger
+Himalayan Griffon,Gyps himalayensis,Accipitriformes,Accipitridae,Northern areas,Resident,LC,Scavenger
+Cinereous Vulture,Aegypius monachus,Accipitriformes,Accipitridae,"Steppe, hills",Winter visitor,NT,Scavenger
+Western Marsh Harrier,Circus aeruginosus,Accipitriformes,Accipitridae,Wetlands,Winter visitor,LC,Carnivore
+Pallid Harrier,Circus macrourus,Accipitriformes,Accipitridae,Grassland,Winter visitor,NT,Carnivore
+Hen Harrier,Circus cyaneus,Accipitriformes,Accipitridae,"Grassland, wetlands",Winter visitor,LC,Carnivore
+Eurasian Hobby,Falco subbuteo,Falconiformes,Falconidae,Open woodland,Summer / passage,LC,Carnivore
+Saker Falcon,Falco cherrug,Falconiformes,Falconidae,"Steppe, plains",Winter visitor,EN,Carnivore
+Laggar Falcon,Falco jugger,Falconiformes,Falconidae,Open country,Resident,LC,Carnivore
+Merlin,Falco columbarius,Falconiformes,Falconidae,Open country,Winter visitor,LC,Carnivore
+Eurasian Eagle-Owl,Bubo bubo,Strigiformes,Strigidae,Cliffs,Resident / winter,LC,Carnivore
+Brown Fish-Owl,Ketupa zeylonensis,Strigiformes,Strigidae,Riverine forest,Resident,LC,Carnivore
+Collared Scops Owl,Otus lettia,Strigiformes,Strigidae,Woodland,Resident,LC,Carnivore
+Indian Scops Owl,Otus bakkamoena,Strigiformes,Strigidae,Punjab,Resident,LC,Carnivore
+Rock Eagle-Owl,Bubo bengalensis,Strigiformes,Strigidae,Rocky hills,Resident,LC,Carnivore
+Common Pheasant,Phasianus colchicus,Galliformes,Phasianidae,Northern areas (introduced),Resident,LC,Omnivore
+Himalayan Snowcock,Tetraogallus himalayensis,Galliformes,Phasianidae,High Himalaya,Resident,LC,Herbivore
+Snow Partridge,Lerwa lerwa,Galliformes,Phasianidae,High Himalaya,Resident,LC,Herbivore
+Himalayan Monal,Lophophorus impejanus,Galliformes,Phasianidae,Northern areas,Resident,LC,Omnivore
+Kalij Pheasant,Lophura leucomelanos,Galliformes,Phasianidae,Northern forests,Resident,LC,Omnivore
+Western Reef Heron,Egretta gularis,Pelecaniformes,Ardeidae,Coastal Sindh,Resident,LC,Piscivore
+Western Osprey,Pandion haliaetus,Accipitriformes,Pandionidae,Large wetlands,Passage / winter,LC,Piscivore

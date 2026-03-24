@@ -1,0 +1,10 @@
+{
+  "description": "Demo mapping: each Pakistani class folder (000-260) borrows images from one CUB-200 class. pakistani_idx % 200 = cub_zero_based_index. This is for training data volume and UI demos, not strict taxonomy.",
+  "cub_root_relative": "../../data/CUB_200_2011",
+  "num_cub_classes": 200,
+  "num_pakistani_classes": 261,
+  "rule": "cub_index = pakistani_class_index % 200",
+  "last_sync": "D:\\DEEP assig 1 birds\\pakistani_birds_dataset_model\\pakistani_bird_project\\scripts\\sync_cub_images.py",
+  "max_per_class": 40,
+  "total_files_written": 10440
+}

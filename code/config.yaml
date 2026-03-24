@@ -1,0 +1,47 @@
+dataset:
+  path: "../dataset/"
+  num_classes: 261
+  image_size: 224
+  train_split: 0.70
+  val_split: 0.15
+  test_split: 0.15
+  species_csv: "../dataset/annotations/master_species_261.csv"
+  cub_root: "../../data/CUB_200_2011"
+
+augmentation:
+  random_rotation: 15
+  horizontal_flip: 0.5
+  color_jitter:
+    brightness: 0.2
+    contrast: 0.2
+    saturation: 0.2
+  normalization:
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+
+models:
+  cnn:
+    learning_rate: 0.001
+    epochs: 100
+    batch_size: 64
+  resnet50:
+    learning_rate: 0.0001
+    epochs: 50
+    batch_size: 32
+    freeze_epochs: 20
+  vit:
+    learning_rate: 0.00005
+    epochs: 50
+    batch_size: 16
+    patch_size: 16
+
+training:
+  early_stopping_patience: 10
+  # Standard layout: models/checkpoints/<architecture>/best.pth (see models/README.md)
+  checkpoint_dir: "../models/checkpoints/"
+  log_dir: "../results/training_curves/tensorboard"
+  amp: true
+  rare_species_weight_multiplier: 2.0
+  rare_species_scientific:
+    - "Aquila nipalensis"
+    - "Aquila rapax"

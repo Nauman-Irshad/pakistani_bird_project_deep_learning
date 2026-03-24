@@ -1,0 +1,9 @@
+{
+  "info": {
+    "description": "Pakistani birds bounding boxes (COCO-style)",
+    "version": "1.0"
+  },
+  "images": [],
+  "annotations": [],
+  "categories": []
+}

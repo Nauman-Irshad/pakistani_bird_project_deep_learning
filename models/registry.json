@@ -1,0 +1,41 @@
+{
+  "project": "pakistani_birds_261",
+  "num_classes": 261,
+  "checkpoints": {
+    "custom_cnn": {
+      "path": "checkpoints/custom_cnn/best.pth",
+      "status": "not_trained",
+      "best_val_loss": null,
+      "best_val_accuracy": null,
+      "epoch": null,
+      "trained_at": null,
+      "notes": "Run: python train.py --model cnn"
+    },
+    "resnet50": {
+      "path": "checkpoints/resnet50/best.pth",
+      "status": "not_trained",
+      "best_val_loss": null,
+      "best_val_accuracy": null,
+      "epoch": null,
+      "trained_at": null,
+      "notes": "Run: python train.py --model resnet50"
+    },
+    "vit_base16": {
+      "path": "checkpoints/vit_base16/best.pth",
+      "status": "not_trained",
+      "best_val_loss": null,
+      "best_val_accuracy": null,
+      "epoch": null,
+      "trained_at": null,
+      "notes": "Run: python train.py --model vit"
+    },
+    "ensemble": {
+      "path": "checkpoints/ensemble/best.pth",
+      "status": "not_trained",
+      "notes": "Combine multiple checkpoints; script optional"
+    }
+  },
+  "legacy_paths": {
+    "resnet50_best.pth": "Old flat file in models/ root — still loaded by web app if new path missing"
+  }
+}

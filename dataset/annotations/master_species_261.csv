@@ -1,0 +1,262 @@
+#,Common_Name_English,Common_Name_Urdu,Scientific_Name,Order,Family,Location,IUCN_Status,Migratory_Status,Feeding_Habit,Total_Count,GPS_Coordinates,Habitat,Reference
+1,Asian Green Bee-eater,Asian Green Bee-eater,Merops orientalis,Coraciiformes,Meropidae,Combined,LC,Resident,Insectivore,40,"29.40,71.68",Forest,Saleem2024
+2,Blue-tailed Bee-eater,Blue-tailed Bee-eater,Merops philippinus,Coraciiformes,Meropidae,South Punjab,LC,Summer_Breeder,Insectivore,89,"29.40,71.68",Forest,Saleem2024
+3,Common Myna,Common Myna,Acridotheres tristis,Passeriformes,Sturnidae,Islamabad,LC,Resident,Omnivore,95,"33.43,73.04",Forest,Bashir2025
+4,Bank Myna,Bank Myna,Acridotheres ginginianus,Passeriformes,Sturnidae,Combined,LC,Resident,Omnivore,32,"29.40,71.68",Forest,Saleem2024
+5,House Crow,House Crow,Corvus splendens,Passeriformes,Corvidae,Islamabad,LC,Resident,Scavenger,111,"33.43,73.04",Urban,Bashir2025
+6,Large-billed Crow,Large-billed Crow,Corvus macrorhynchos,Passeriformes,Corvidae,Combined,LC,Resident,Omnivore,8,"29.40,71.68",Forest,Saleem2024
+7,House Sparrow,House Sparrow,Passer domesticus,Passeriformes,Passeridae,Combined,LC,Resident,Granivore,25,"29.40,71.68",Forest,Saleem2024
+8,Eurasian Tree Sparrow,Eurasian Tree Sparrow,Passer montanus,Passeriformes,Passeridae,Combined,LC,Resident,Granivore,75,"29.40,71.68",Forest,Saleem2024
+9,Red-vented Bulbul,Red-vented Bulbul,Pycnonotus cafer,Passeriformes,Pycnonotidae,Islamabad,LC,Resident,Omnivore,130,"33.43,73.04",Forest,Bashir2025
+10,White-eared Bulbul,White-eared Bulbul,Pycnonotus leucotis,Passeriformes,Pycnonotidae,Combined,LC,Resident,Omnivore,13,"29.40,71.68",Forest,Saleem2024
+11,Black Drongo,Black Drongo,Dicrurus macrocercus,Passeriformes,Dicruridae,Combined,LC,Resident,Insectivore,90,"29.40,71.68",Forest,Saleem2024
+12,Ashy Drongo,Ashy Drongo,Dicrurus leucophaeus,Passeriformes,Dicruridae,Combined,LC,Summer_Breeder,Insectivore,48,"29.40,71.68",Forest,Saleem2024
+13,Oriental Magpie-Robin,Oriental Magpie-Robin,Copsychus saularis,Passeriformes,Muscicapidae,Combined,LC,Resident,Insectivore,23,"29.40,71.68",Forest,Saleem2024
+14,Indian Robin,Indian Robin,Copsychus fulicatus,Passeriformes,Muscicapidae,Combined,LC,Resident,Insectivore,104,"29.40,71.68",Forest,Saleem2024
+15,Common Tailorbird,Common Tailorbird,Orthotomus sutorius,Passeriformes,Cisticolidae,Islamabad,LC,Resident,Insectivore,26,"33.43,73.04",Forest,Bashir2025
+16,Purple Sunbird,Purple Sunbird,Cinnyris asiaticus,Passeriformes,Nectariniidae,Combined,LC,Resident,Nectarivore,72,"29.40,71.68",Forest,Saleem2024
+17,Purple-rumped Sunbird,Purple-rumped Sunbird,Leptocoma zeylonica,Passeriformes,Nectariniidae,Combined,LC,Resident,Nectarivore,109,"29.40,71.68",Forest,Saleem2024
+18,Rose-ringed Parakeet,Rose-ringed Parakeet,Psittacula krameri,Psittaciformes,Psittaculidae,Combined,LC,Resident,Granivore,39,"29.40,71.68",Forest,Saleem2024
+19,Alexandrine Parakeet,Alexandrine Parakeet,Psittacula eupatria,Psittaciformes,Psittaculidae,Combined,NT,Resident,Granivore,100,"29.40,71.68",Forest,Saleem2024
+20,Indian Peafowl,Indian Peafowl,Pavo cristatus,Galliformes,Phasianidae,Combined,LC,Resident,Omnivore,86,"29.40,71.68",Desert,Saleem2024
+21,Grey Francolin,Grey Francolin,Ortygornis pondicerianus,Galliformes,Phasianidae,Combined,LC,Resident,Omnivore,81,"29.40,71.68",Forest,Saleem2024
+22,Black Francolin,Black Francolin,Francolinus francolinus,Galliformes,Phasianidae,Combined,LC,Resident,Omnivore,51,"29.40,71.68",Agri-Rural,Saleem2024
+23,Chukar Partridge,Chukar Partridge,Alectoris chukar,Galliformes,Phasianidae,Combined,LC,Resident,Granivore,103,"29.40,71.68",Forest,Saleem2024
+24,See-see Partridge,See-see Partridge,Ammoperdix griseogularis,Galliformes,Phasianidae,Combined,LC,Resident,Granivore,18,"29.40,71.68",Forest,Saleem2024
+25,Rock Pigeon,Rock Pigeon,Columba livia,Columbiformes,Columbidae,Combined,LC,Resident,Granivore,16,"29.40,71.68",Forest,Saleem2024
+26,Eurasian Collared Dove,Eurasian Collared Dove,Streptopelia decaocto,Columbiformes,Columbidae,Combined,LC,Resident,Granivore,24,"29.40,71.68",Urban,Saleem2024
+27,Laughing Dove,Laughing Dove,Spilopelia senegalensis,Columbiformes,Columbidae,Combined,LC,Resident,Granivore,136,"29.40,71.68",Agri-Rural,Saleem2024
+28,Yellow-footed Green Pigeon,Yellow-footed Green Pigeon,Treron phoenicopterus,Columbiformes,Columbidae,Combined,LC,Resident,Frugivore,47,"29.40,71.68",Forest,Saleem2024
+29,Asian Koel,Asian Koel,Eudynamys scolopaceus,Cuculiformes,Cuculidae,Combined,LC,Summer_Breeder,Omnivore,83,"29.40,71.68",Forest,Saleem2024
+30,Common Cuckoo,Common Cuckoo,Cuculus canorus,Cuculiformes,Cuculidae,Combined,LC,Summer_Breeder,Insectivore,47,"29.40,71.68",Forest,Saleem2024
+31,Greater Coucal,Greater Coucal,Centropus sinensis,Cuculiformes,Centropodidae,Combined,LC,Resident,Omnivore,98,"29.40,71.68",Forest,Saleem2024
+32,White-throated Kingfisher,White-throated Kingfisher,Halcyon smyrnensis,Coraciiformes,Alcedinidae,Combined,LC,Resident,Carnivore,63,"29.40,71.68",Forest,Saleem2024
+33,Common Kingfisher,Common Kingfisher,Alcedo atthis,Coraciiformes,Alcedinidae,Combined,LC,Resident,Piscivore,32,"29.40,71.68",Wetland,Saleem2024
+34,Pied Kingfisher,Pied Kingfisher,Ceryle rudis,Coraciiformes,Alcedinidae,Combined,LC,Resident,Piscivore,36,"29.40,71.68",Forest,Saleem2024
+35,Indian Roller,Indian Roller,Coracias benghalensis,Coraciiformes,Coraciidae,Combined,LC,Resident,Insectivore,83,"29.40,71.68",Forest,Saleem2024
+36,Common Hoopoe,Common Hoopoe,Upupa epops,Bucerotiformes,Upupidae,Combined,LC,Resident,Insectivore,111,"29.40,71.68",Forest,Saleem2024
+37,Cattle Egret,Cattle Egret,Bubulcus ibis,Pelecaniformes,Ardeidae,Combined,LC,Resident,Insectivore,138,"29.40,71.68",Agri-Rural,Saleem2024
+38,Little Egret,Little Egret,Egretta garzetta,Pelecaniformes,Ardeidae,Combined,LC,Resident,Piscivore,11,"29.40,71.68",Wetland,Saleem2024
+39,Great Egret,Great Egret,Ardea alba,Pelecaniformes,Ardeidae,Combined,LC,Winter_Visitor,Piscivore,22,"29.40,71.68",Wetland,Saleem2024
+40,Grey Heron,Grey Heron,Ardea cinerea,Pelecaniformes,Ardeidae,Combined,LC,Winter_Visitor,Piscivore,15,"29.40,71.68",Wetland,Saleem2024
+41,Black-crowned Night Heron,Black-crowned Night Heron,Nycticorax nycticorax,Pelecaniformes,Ardeidae,Combined,LC,Resident,Piscivore,30,"29.40,71.68",Wetland,Saleem2024
+42,Indian Pond Heron,Indian Pond Heron,Ardeola grayii,Pelecaniformes,Ardeidae,Combined,LC,Resident,Piscivore,33,"29.40,71.68",Forest,Saleem2024
+43,Black-headed Ibis,Black-headed Ibis,Threskiornis melanocephalus,Pelecaniformes,Threskiornithidae,Combined,NT,Resident,Carnivore,102,"29.40,71.68",Wetland,Saleem2024
+44,Glossy Ibis,Glossy Ibis,Plegadis falcinellus,Pelecaniformes,Threskiornithidae,Combined,LC,Winter_Visitor,Carnivore,145,"29.40,71.68",Wetland,Saleem2024
+45,Greater Flamingo,Greater Flamingo,Phoenicopterus roseus,Phoenicopteriformes,Phoenicopteridae,Combined,LC,Winter_Visitor,Omnivore,24,"29.40,71.68",Forest,Saleem2024
+46,Black-winged Stilt,Black-winged Stilt,Himantopus himantopus,Charadriiformes,Recurvirostridae,Combined,LC,Winter_Visitor,Insectivore,148,"29.40,71.68",Wetland,Saleem2024
+47,Northern Lapwing,Northern Lapwing,Vanellus vanellus,Charadriiformes,Charadriidae,Combined,LC,Winter_Visitor,Insectivore,61,"29.40,71.68",Forest,Saleem2024
+48,Red-wattled Lapwing,Red-wattled Lapwing,Vanellus indicus,Charadriiformes,Charadriidae,Combined,LC,Resident,Insectivore,59,"29.40,71.68",Forest,Saleem2024
+49,Little Ringed Plover,Little Ringed Plover,Charadrius dubius,Charadriiformes,Charadriidae,Combined,LC,Summer_Breeder,Insectivore,56,"29.40,71.68",Forest,Saleem2024
+50,Common Sandpiper,Common Sandpiper,Actitis hypoleucos,Charadriiformes,Scolopacidae,Combined,LC,Winter_Visitor,Insectivore,53,"29.40,71.68",Wetland,Saleem2024
+51,Common Redshank,Common Redshank,Tringa totanus,Charadriiformes,Scolopacidae,Combined,LC,Winter_Visitor,Carnivore,13,"29.40,71.68",Wetland,Saleem2024
+52,Bar-headed Goose,Bar-headed Goose,Anser indicus,Anseriformes,Anatidae,Combined,LC,Winter_Visitor,Omnivore,31,"29.40,71.68",Wetland,Saleem2024
+53,Ruddy Shelduck,Ruddy Shelduck,Tadorna ferruginea,Anseriformes,Anatidae,Combined,LC,Winter_Visitor,Omnivore,52,"29.40,71.68",Wetland,Saleem2024
+54,Northern Shoveler,Northern Shoveler,Spatula clypeata,Anseriformes,Anatidae,Combined,LC,Winter_Visitor,Omnivore,1,"29.40,71.68",Wetland,Saleem2024
+55,Common Pochard,Common Pochard,Aythya ferina,Anseriformes,Anatidae,Combined,VU,Winter_Visitor,Omnivore,40,"29.40,71.68",Wetland,Saleem2024
+56,Mallard,Mallard,Anas platyrhynchos,Anseriformes,Anatidae,Combined,LC,Winter_Visitor,Omnivore,107,"29.40,71.68",Wetland,Saleem2024
+57,Indian Spot-billed Duck,Indian Spot-billed Duck,Anas poecilorhyncha,Anseriformes,Anatidae,Combined,LC,Winter_Visitor,Omnivore,149,"29.40,71.68",Wetland,Saleem2024
+58,Black Kite,Black Kite,Milvus migrans,Accipitriformes,Accipitridae,Combined,LC,Resident,Scavenger,120,"29.40,71.68",Forest,Saleem2024
+59,Steppe Eagle,Steppe Eagle,Aquila nipalensis,Accipitriformes,Accipitridae,Combined,EN,Winter_Visitor,Carnivore,108,"29.40,71.68",Forest,Saleem2024
+60,Eurasian Sparrowhawk,Eurasian Sparrowhawk,Accipiter nisus,Accipitriformes,Accipitridae,Combined,LC,Winter_Visitor,Carnivore,133,"29.40,71.68",Forest,Saleem2024
+61,Long-legged Buzzard,Long-legged Buzzard,Buteo rufinus,Accipitriformes,Accipitridae,Combined,LC,Winter_Visitor,Carnivore,11,"29.40,71.68",Forest,Saleem2024
+62,Common Buzzard,Common Buzzard,Buteo buteo,Accipitriformes,Accipitridae,Combined,LC,Winter_Visitor,Carnivore,51,"29.40,71.68",Forest,Saleem2024
+63,Shikra,Shikra,Accipiter badius,Accipitriformes,Accipitridae,Combined,LC,Resident,Carnivore,49,"29.40,71.68",Forest,Saleem2024
+64,Bonelli's Eagle,Bonelli's Eagle,Aquila fasciata,Accipitriformes,Accipitridae,Combined,LC,Resident,Carnivore,125,"29.40,71.68",Forest,Saleem2024
+65,Common Kestrel,Common Kestrel,Falco tinnunculus,Falconiformes,Falconidae,Combined,LC,Winter_Visitor,Carnivore,104,"29.40,71.68",Forest,Saleem2024
+66,Peregrine Falcon,Peregrine Falcon,Falco peregrinus,Falconiformes,Falconidae,Combined,LC,Winter_Visitor,Carnivore,101,"29.40,71.68",Forest,Saleem2024
+67,Little Grebe,Little Grebe,Tachybaptus ruficollis,Podicipediformes,Podicipedidae,Combined,LC,Resident,Piscivore,4,"29.40,71.68",Wetland,Saleem2024
+68,Great Cormorant,Great Cormorant,Phalacrocorax carbo,Suliformes,Phalacrocoracidae,Combined,LC,Winter_Visitor,Piscivore,3,"29.40,71.68",Wetland,Saleem2024
+69,Little Cormorant,Little Cormorant,Microcarbo niger,Suliformes,Phalacrocoracidae,Combined,LC,Resident,Piscivore,109,"29.40,71.68",Wetland,Saleem2024
+70,Grey-headed Swamphen,Grey-headed Swamphen,Porphyrio poliocephalus,Gruiformes,Rallidae,Combined,LC,Resident,Omnivore,62,"29.40,71.68",Forest,Saleem2024
+71,Common Moorhen,Common Moorhen,Gallinula chloropus,Gruiformes,Rallidae,Combined,LC,Winter_Visitor,Omnivore,1,"29.40,71.68",Wetland,Saleem2024
+72,Brown-headed Gull,Brown-headed Gull,Chroicocephalus brunnicephalus,Charadriiformes,Laridae,Combined,LC,Winter_Visitor,Piscivore,30,"29.40,71.68",Forest,Saleem2024
+73,Pallas's Gull,Pallas's Gull,Ichthyaetus ichthyaetus,Charadriiformes,Laridae,Combined,LC,Winter_Visitor,Piscivore,42,"29.40,71.68",Forest,Saleem2024
+74,Common Tern,Common Tern,Sterna hirundo,Charadriiformes,Sternidae,Combined,LC,Summer_Breeder,Piscivore,81,"29.40,71.68",Forest,Saleem2024
+75,Spotted Dove,Spotted Dove,Spilopelia chinensis,Columbiformes,Columbidae,Combined,LC,Resident,Granivore,4,"29.40,71.68",Forest,Saleem2024
+76,Common Wood Pigeon,Common Wood Pigeon,Columba palumbus,Columbiformes,Columbidae,Combined,LC,Winter_Visitor,Granivore,116,"29.40,71.68",Forest,Saleem2024
+77,White-throated Fantail,White-throated Fantail,Rhipidura albicollis,Passeriformes,Rhipiduridae,Combined,LC,Resident,Insectivore,18,"29.40,71.68",Forest,Saleem2024
+78,Grey Wagtail,Grey Wagtail,Motacilla cinerea,Passeriformes,Motacillidae,Combined,LC,Winter_Visitor,Insectivore,74,"29.40,71.68",Forest,Saleem2024
+79,White Wagtail,White Wagtail,Motacilla alba,Passeriformes,Motacillidae,Combined,LC,Winter_Visitor,Insectivore,9,"29.40,71.68",Forest,Saleem2024
+80,Citrine Wagtail,Citrine Wagtail,Motacilla citreola,Passeriformes,Motacillidae,Combined,LC,Winter_Visitor,Insectivore,119,"29.40,71.68",Wetland,Saleem2024
+81,Richard's Pipit,Richard's Pipit,Anthus richardi,Passeriformes,Motacillidae,Combined,LC,Winter_Visitor,Insectivore,46,"29.40,71.68",Forest,Saleem2024
+82,Olive-backed Pipit,Olive-backed Pipit,Anthus hodgsoni,Passeriformes,Motacillidae,Combined,LC,Winter_Visitor,Insectivore,140,"29.40,71.68",Forest,Saleem2024
+83,Common Chiffchaff,Common Chiffchaff,Phylloscopus collybita,Passeriformes,Phylloscopidae,Combined,LC,Winter_Visitor,Insectivore,66,"29.40,71.68",Forest,Saleem2024
+84,Greenish Warbler,Greenish Warbler,Phylloscopus trochiloides,Passeriformes,Phylloscopidae,Combined,LC,Summer_Breeder,Insectivore,72,"29.40,71.68",Forest,Saleem2024
+85,Common Babbler,Common Babbler,Turdoides caudata,Passeriformes,Leiothrichidae,Combined,LC,Resident,Omnivore,141,"29.40,71.68",Forest,Saleem2024
+86,Jungle Babbler,Jungle Babbler,Argya striata,Passeriformes,Leiothrichidae,Combined,LC,Resident,Omnivore,136,"29.40,71.68",Forest,Saleem2024
+87,Rufous Treepie,Rufous Treepie,Dendrocitta vagabunda,Passeriformes,Corvidae,Combined,LC,Resident,Omnivore,15,"29.40,71.68",Forest,Saleem2024
+88,House Swift,House Swift,Apus nipalensis,Apodiformes,Apodidae,Combined,LC,Resident,Insectivore,30,"29.40,71.68",Urban,Saleem2024
+89,Little Swift,Little Swift,Apus affinis,Apodiformes,Apodidae,Combined,LC,Resident,Insectivore,139,"29.40,71.68",Urban,Saleem2024
+90,Barn Swallow,Barn Swallow,Hirundo rustica,Passeriformes,Hirundinidae,Combined,LC,Summer_Breeder,Insectivore,148,"29.40,71.68",Forest,Saleem2024
+91,Wire-tailed Swallow,Wire-tailed Swallow,Hirundo smithii,Passeriformes,Hirundinidae,Combined,LC,Resident,Insectivore,121,"29.40,71.68",Forest,Saleem2024
+92,Red-rumped Swallow,Red-rumped Swallow,Cecropis daurica,Passeriformes,Hirundinidae,Combined,LC,Resident,Insectivore,39,"29.40,71.68",Forest,Saleem2024
+93,Crested Lark,Crested Lark,Galerida cristata,Passeriformes,Alaudidae,Combined,LC,Resident,Insectivore,90,"29.40,71.68",Agri-Rural,Saleem2024
+94,Greater Short-toed Lark,Greater Short-toed Lark,Calandrella brachydactyla,Passeriformes,Alaudidae,Combined,LC,Winter_Visitor,Insectivore,87,"29.40,71.68",Forest,Saleem2024
+95,Brown Rock Chat,Brown Rock Chat,Oenanthe fusca,Passeriformes,Muscicapidae,Combined,LC,Resident,Insectivore,61,"29.40,71.68",Forest,Saleem2024
+96,Brown Accentor,Brown Accentor,Prunella fulvescens,Passeriformes,Prunellidae,Combined,LC,Resident,Insectivore,97,"29.40,71.68",Forest,Saleem2024
+97,Blue Rock Thrush,Blue Rock Thrush,Monticola solitarius,Passeriformes,Muscicapidae,Combined,LC,Winter_Visitor,Insectivore,56,"29.40,71.68",Forest,Saleem2024
+98,Song Thrush,Song Thrush,Turdus philomelos,Passeriformes,Turdidae,Combined,LC,Winter_Visitor,Omnivore,19,"29.40,71.68",Forest,Saleem2024
+99,Common Blackbird,Common Blackbird,Turdus merula,Passeriformes,Turdidae,Combined,LC,Winter_Visitor,Omnivore,114,"29.40,71.68",Forest,Saleem2024
+100,Spotted Owlet,Spotted Owlet,Athene brama,Strigiformes,Strigidae,Combined,LC,Resident,Carnivore,100,"29.40,71.68",Forest,Saleem2024
+101,Little Owl,Little Owl,Athene noctua,Strigiformes,Strigidae,Combined,LC,Resident,Carnivore,85,"29.40,71.68",Forest,Saleem2024
+102,Long-eared Owl,Long-eared Owl,Asio otus,Strigiformes,Strigidae,Combined,LC,Winter_Visitor,Carnivore,38,"29.40,71.68",Forest,Saleem2024
+103,Indian Nightjar,Indian Nightjar,Caprimulgus asiaticus,Caprimulgiformes,Caprimulgidae,Combined,LC,Resident,Insectivore,131,"29.40,71.68",Forest,Saleem2024
+104,Alpine Swift,Alpine Swift,Tachymarptis melba,Apodiformes,Apodidae,Combined,LC,Summer_Breeder,Insectivore,50,"29.40,71.68",Forest,Saleem2024
+105,White-breasted Waterhen,White-breasted Waterhen,Amaurornis phoenicurus,Gruiformes,Rallidae,Combined,LC,Resident,Omnivore,114,"29.40,71.68",Wetland,Saleem2024
+106,Brown Crake,Brown Crake,Zapornia akool,Gruiformes,Rallidae,Combined,LC,Resident,Omnivore,97,"29.40,71.68",Forest,Saleem2024
+107,Barred Buttonquail,Barred Buttonquail,Turnix suscitator,Charadriiformes,Turnicidae,Combined,LC,Resident,Insectivore,108,"29.40,71.68",Forest,Saleem2024
+108,Greater Painted-snipe,Greater Painted-snipe,Rostratula benghalensis,Charadriiformes,Rostratulidae,Combined,LC,Resident,Insectivore,15,"29.40,71.68",Wetland,Saleem2024
+109,Eurasian Thick-knee,Eurasian Thick-knee,Burhinus oedicnemus,Charadriiformes,Burhinidae,Combined,LC,Winter_Visitor,Insectivore,61,"29.40,71.68",Agri-Rural,Saleem2024
+110,Indian Courser,Indian Courser,Cursorius coromandelicus,Charadriiformes,Glareolidae,Combined,LC,Resident,Insectivore,139,"29.40,71.68",Agri-Rural,Saleem2024
+111,Temminck's Stint,Temminck's Stint,Calidris temminckii,Charadriiformes,Scolopacidae,Combined,LC,Winter_Visitor,Insectivore,63,"29.40,71.68",Wetland,Saleem2024
+112,Little Stint,Little Stint,Calidris minuta,Charadriiformes,Scolopacidae,Combined,LC,Winter_Visitor,Insectivore,112,"29.40,71.68",Wetland,Saleem2024
+113,Common Greenshank,Common Greenshank,Tringa nebularia,Charadriiformes,Scolopacidae,Combined,LC,Winter_Visitor,Carnivore,69,"29.40,71.68",Wetland,Saleem2024
+114,Green Sandpiper,Green Sandpiper,Tringa ochropus,Charadriiformes,Scolopacidae,Combined,LC,Winter_Visitor,Insectivore,19,"29.40,71.68",Wetland,Saleem2024
+115,Pied Avocet,Pied Avocet,Recurvirostra avosetta,Charadriiformes,Recurvirostridae,Combined,LC,Winter_Visitor,Carnivore,92,"29.40,71.68",Wetland,Saleem2024
+116,Eurasian Curlew,Eurasian Curlew,Numenius arquata,Charadriiformes,Scolopacidae,Combined,NT,Winter_Visitor,Carnivore,71,"29.40,71.68",Forest,Saleem2024
+117,Whiskered Tern,Whiskered Tern,Chlidonias hybrida,Charadriiformes,Laridae,Combined,LC,Summer_Breeder,Piscivore,91,"29.40,71.68",Wetland,Saleem2024
+118,River Tern,River Tern,Sterna aurantia,Charadriiformes,Sternidae,Combined,LC,Resident,Piscivore,96,"29.40,71.68",Forest,Saleem2024
+119,Gull-billed Tern,Gull-billed Tern,Gelochelidon nilotica,Charadriiformes,Laridae,Combined,LC,Resident,Piscivore,48,"29.40,71.68",Forest,Saleem2024
+120,White-bellied Drongo,White-bellied Drongo,Dicrurus caerulescens,Passeriformes,Dicruridae,Combined,LC,Resident,Insectivore,87,"29.40,71.68",Forest,Saleem2024
+121,Indian Golden Oriole,Indian Golden Oriole,Oriolus kundoo,Passeriformes,Oriolidae,Combined,LC,Summer_Breeder,Omnivore,87,"29.40,71.68",Forest,Saleem2024
+122,Black-rumped Flameback,Black-rumped Flameback,Dinopium benghalense,Piciformes,Picidae,Combined,LC,Resident,Insectivore,13,"29.40,71.68",Forest,Saleem2024
+123,Brown-fronted Woodpecker,Brown-fronted Woodpecker,Dendrocoptes auriceps,Piciformes,Picidae,Combined,LC,Resident,Insectivore,133,"29.40,71.68",Forest,Saleem2024
+124,Syrian Woodpecker,Syrian Woodpecker,Dendrocopos syriacus,Piciformes,Picidae,Combined,LC,Resident,Insectivore,70,"29.40,71.68",Forest,Saleem2024
+125,Cinereous Tit,Cinereous Tit,Parus cinereus,Passeriformes,Paridae,Combined,LC,Resident,Insectivore,23,"29.40,71.68",Forest,Saleem2024
+126,Grey-headed Canary-flycatcher,Grey-headed Canary-flycatcher,Culicicapa ceylonensis,Passeriformes,Stenostiridae,Combined,LC,Summer_Breeder,Insectivore,16,"29.40,71.68",Forest,Saleem2024
+127,Verditer Flycatcher,Verditer Flycatcher,Eumyias thalassinus,Passeriformes,Muscicapidae,Combined,LC,Summer_Breeder,Insectivore,33,"29.40,71.68",Forest,Saleem2024
+128,Grey Bush Chat,Grey Bush Chat,Saxicola ferreus,Passeriformes,Muscicapidae,Combined,LC,Summer_Breeder,Insectivore,118,"29.40,71.68",Forest,Saleem2024
+129,Pied Bush Chat,Pied Bush Chat,Saxicola caprata,Passeriformes,Muscicapidae,Combined,LC,Resident,Insectivore,146,"29.40,71.68",Forest,Saleem2024
+130,Isabelline Wheatear,Isabelline Wheatear,Oenanthe isabellina,Passeriformes,Muscicapidae,Combined,LC,Winter_Visitor,Insectivore,133,"29.40,71.68",Forest,Saleem2024
+131,Desert Wheatear,Desert Wheatear,Oenanthe deserti,Passeriformes,Muscicapidae,Combined,LC,Winter_Visitor,Insectivore,97,"29.40,71.68",Desert,Saleem2024
+132,Variable Wheatear,Variable Wheatear,Oenanthe picata,Passeriformes,Muscicapidae,Combined,LC,Winter_Visitor,Insectivore,117,"29.40,71.68",Forest,Saleem2024
+133,White-capped Bunting,White-capped Bunting,Emberiza stewarti,Passeriformes,Emberizidae,Combined,LC,Summer_Breeder,Granivore,115,"29.40,71.68",Forest,Saleem2024
+134,Black-headed Bunting,Black-headed Bunting,Emberiza melanocephala,Passeriformes,Emberizidae,Combined,LC,Resident,Omnivore,79,"29.40,71.68",Forest,Saleem2024
+135,House Bunting,House Bunting,Emberiza striolata,Passeriformes,Emberizidae,Combined,LC,Resident,Granivore,11,"29.40,71.68",Forest,Saleem2024
+136,Indian Silverbill,Indian Silverbill,Euodice malabarica,Passeriformes,Estrildidae,Combined,LC,Resident,Granivore,91,"29.40,71.68",Forest,Saleem2024
+137,Scaly-breasted Munia,Scaly-breasted Munia,Lonchura punctulata,Passeriformes,Estrildidae,Combined,LC,Resident,Granivore,44,"29.40,71.68",Forest,Saleem2024
+138,Long-tailed Minivet,Long-tailed Minivet,Pericrocotus ethologus,Passeriformes,Campephagidae,Combined,LC,Summer_Breeder,Insectivore,32,"29.40,71.68",Forest,Saleem2024
+139,Small Minivet,Small Minivet,Pericrocotus cinnamomeus,Passeriformes,Campephagidae,Combined,LC,Resident,Insectivore,108,"29.40,71.68",Forest,Saleem2024
+140,Large Cuckooshrike,Large Cuckooshrike,Coracina macei,Passeriformes,Campephagidae,Combined,LC,Resident,Insectivore,70,"29.40,71.68",Forest,Saleem2024
+141,White-bellied Minivet,White-bellied Minivet,Pericrocotus erythropygius,Passeriformes,Campephagidae,Combined,LC,Resident,Insectivore,125,"29.40,71.68",Desert,Saleem2024
+142,Indian Grey Hornbill,Indian Grey Hornbill,Ocyceros birostris,Bucerotiformes,Bucerotidae,Combined,LC,Resident,Frugivore,45,"29.40,71.68",Forest,Saleem2024
+143,Indian White-backed Vulture,Indian White-backed Vulture,Gyps bengalensis,Accipitriformes,Accipitridae,Combined,EN,Resident,Scavenger,110,"29.40,71.68",Forest,Saleem2024
+144,Egyptian Vulture,Egyptian Vulture,Neophron percnopterus,Accipitriformes,Accipitridae,Combined,EN,Resident,Scavenger,84,"29.40,71.68",Forest,Saleem2024
+145,Griffon Vulture,Griffon Vulture,Gyps fulvus,Accipitriformes,Accipitridae,Combined,LC,Winter_Visitor,Scavenger,114,"29.40,71.68",Forest,Saleem2024
+146,Himalayan Griffon,Himalayan Griffon,Gyps himalayensis,Accipitriformes,Accipitridae,Combined,LC,Resident,Scavenger,146,"29.40,71.68",Forest,Saleem2024
+147,Cinereous Vulture,Cinereous Vulture,Aegypius monachus,Accipitriformes,Accipitridae,Combined,NT,Winter_Visitor,Scavenger,113,"29.40,71.68",Forest,Saleem2024
+148,Western Marsh Harrier,Western Marsh Harrier,Circus aeruginosus,Accipitriformes,Accipitridae,Combined,LC,Winter_Visitor,Carnivore,6,"29.40,71.68",Wetland,Saleem2024
+149,Pallid Harrier,Pallid Harrier,Circus macrourus,Accipitriformes,Accipitridae,Combined,NT,Winter_Visitor,Carnivore,62,"29.40,71.68",Forest,Saleem2024
+150,Hen Harrier,Hen Harrier,Circus cyaneus,Accipitriformes,Accipitridae,Combined,LC,Winter_Visitor,Carnivore,118,"29.40,71.68",Wetland,Saleem2024
+151,Eurasian Hobby,Eurasian Hobby,Falco subbuteo,Falconiformes,Falconidae,Combined,LC,Summer_Breeder,Carnivore,107,"29.40,71.68",Forest,Saleem2024
+152,Saker Falcon,Saker Falcon,Falco cherrug,Falconiformes,Falconidae,Combined,EN,Winter_Visitor,Carnivore,135,"29.40,71.68",Agri-Rural,Saleem2024
+153,Laggar Falcon,Laggar Falcon,Falco jugger,Falconiformes,Falconidae,Combined,LC,Resident,Carnivore,51,"29.40,71.68",Forest,Saleem2024
+154,Merlin,Merlin,Falco columbarius,Falconiformes,Falconidae,Combined,LC,Winter_Visitor,Carnivore,57,"29.40,71.68",Forest,Saleem2024
+155,Eurasian Eagle-Owl,Eurasian Eagle-Owl,Bubo bubo,Strigiformes,Strigidae,Combined,LC,Winter_Visitor,Carnivore,76,"29.40,71.68",Forest,Saleem2024
+156,Brown Fish-Owl,Brown Fish-Owl,Ketupa zeylonensis,Strigiformes,Strigidae,Combined,LC,Resident,Carnivore,102,"29.40,71.68",Forest,Saleem2024
+157,Collared Scops Owl,Collared Scops Owl,Otus lettia,Strigiformes,Strigidae,Combined,LC,Resident,Carnivore,95,"29.40,71.68",Forest,Saleem2024
+158,Indian Scops Owl,Indian Scops Owl,Otus bakkamoena,Strigiformes,Strigidae,Combined,LC,Resident,Carnivore,129,"29.40,71.68",Forest,Saleem2024
+159,Rock Eagle-Owl,Rock Eagle-Owl,Bubo bengalensis,Strigiformes,Strigidae,Combined,LC,Resident,Carnivore,87,"29.40,71.68",Forest,Saleem2024
+160,Common Pheasant,Common Pheasant,Phasianus colchicus,Galliformes,Phasianidae,Combined,LC,Resident,Omnivore,113,"29.40,71.68",Forest,Saleem2024
+161,Himalayan Snowcock,Himalayan Snowcock,Tetraogallus himalayensis,Galliformes,Phasianidae,Combined,LC,Resident,Omnivore,61,"29.40,71.68",Forest,Saleem2024
+162,Snow Partridge,Snow Partridge,Lerwa lerwa,Galliformes,Phasianidae,Combined,LC,Resident,Omnivore,5,"29.40,71.68",Forest,Saleem2024
+163,Himalayan Monal,Himalayan Monal,Lophophorus impejanus,Galliformes,Phasianidae,Combined,LC,Resident,Omnivore,1,"29.40,71.68",Forest,Saleem2024
+164,Kalij Pheasant,Kalij Pheasant,Lophura leucomelanos,Galliformes,Phasianidae,Combined,LC,Resident,Omnivore,136,"29.40,71.68",Forest,Saleem2024
+165,Western Reef Heron,Western Reef Heron,Egretta gularis,Pelecaniformes,Ardeidae,Combined,LC,Resident,Piscivore,113,"29.40,71.68",Forest,Saleem2024
+166,Western Osprey,Western Osprey,Pandion haliaetus,Accipitriformes,Pandionidae,Combined,LC,Winter_Visitor,Piscivore,115,"29.40,71.68",Wetland,Saleem2024
+167,Northern Goshawk,شمالی باز,Accipiter gentilis,Accipitriformes,Accipitridae,Islamabad,LC,Winter_Visitor,Carnivore,3,"33.72,73.05",Forest,Bashir2025
+168,Besra,بیسرا,Accipiter virgatus,Accipitriformes,Accipitridae,Islamabad,LC,Resident,Carnivore,4,"33.72,73.05",Forest,Bashir2025
+169,Greater Spotted Eagle,بڑا چتکبرا عقاب,Clanga clanga,Accipitriformes,Accipitridae,Islamabad,VU,Winter_Visitor,Carnivore,2,"33.68,73.12",Wetland,Bashir2025
+170,Imperial Eagle,شاہی عقاب,Aquila heliaca,Accipitriformes,Accipitridae,South Punjab,VU,Winter_Visitor,Carnivore,2,"29.50,71.20",Desert,Saleem2024
+171,Montagu's Harrier,مونٹیگو ہیرئر,Circus pygargus,Accipitriformes,Accipitridae,Islamabad,LC,Summer_Breeder,Carnivore,5,"33.68,73.12",Agri-Rural,Bashir2025
+172,Pallid Swift,پیلا ابابیل,Apus pallidus,Apodiformes,Apodidae,Islamabad,LC,Summer_Breeder,Insectivore,8,"33.43,73.04",Urban,Bashir2025
+173,Pacific Swift,بحر الکاہل ابابیل,Apus pacificus,Apodiformes,Apodidae,Islamabad,LC,Summer_Breeder,Insectivore,6,"33.43,73.04",Urban,Bashir2025
+174,Sand Martin,ریت بالو,Riparia riparia,Passeriformes,Hirundinidae,Combined,LC,Summer_Breeder,Insectivore,19,"30.35,73.39",Wetland,"Sial2024,Bashir2025"
+175,Eurasian Crag Martin,یورپی چٹان مارٹن,Ptyonoprogne rupestris,Passeriformes,Hirundinidae,Islamabad,LC,Resident,Insectivore,7,"33.75,73.05",Forest,Bashir2025
+176,Dusky Crag Martin,دھندلا چٹان مارٹن,Ptyonoprogne concolor,Passeriformes,Hirundinidae,Islamabad,LC,Resident,Insectivore,9,"33.75,73.05",Forest,Bashir2025
+177,Asian House Martin,ایشیائی گھر مارٹن,Delichon dasypus,Passeriformes,Hirundinidae,Islamabad,LC,Summer_Breeder,Insectivore,11,"33.72,73.05",Forest,Bashir2025
+178,Streaked Weaver,دھاری دار بایا,Ploceus manyar,Passeriformes,Ploceidae,South Punjab,LC,Resident,Omnivore,14,"30.10,71.50",Wetland,Saleem2024
+179,Black-breasted Weaver,کالے سینے والا بایا,Ploceus benghalensis,Passeriformes,Ploceidae,South Punjab,LC,Resident,Omnivore,8,"29.90,72.00",Wetland,Saleem2024
+180,Chestnut Munia,شاہ بلوط منیا,Lonchura atricapilla,Passeriformes,Estrildidae,South Punjab,LC,Resident,Granivore,6,"30.00,71.80",Agri-Rural,Saleem2024
+181,Yellow-eyed Babbler,پیلی آنکھ والا بھنڈ,Chrysomma sinense,Passeriformes,Paradoxornithidae,South Punjab,LC,Resident,Omnivore,9,"30.05,71.45",Agri-Rural,Saleem2024
+182,Sind Sparrow,سندھی چڑیا,Passer pyrrhonotus,Passeriformes,Passeridae,South Punjab,LC,Resident,Granivore,7,"30.20,71.40",Urban,Saleem2024
+183,Spanish Sparrow,ہسپانوی چڑیا,Passer hispaniolensis,Passeriformes,Passeridae,South Punjab,LC,Winter_Visitor,Granivore,5,"30.00,71.50",Agri-Rural,Saleem2024
+184,Yellow-throated Sparrow,پیلے گلے والی چڑیا,Gymnoris ptychophila,Passeriformes,Passeridae,South Punjab,LC,Resident,Granivore,8,"29.80,71.90",Desert,Saleem2024
+185,Chestnut-shouldered Petronia,شاہ بلوط کندھے والا,Gymnoris xanthocollis,Passeriformes,Passeridae,South Punjab,LC,Resident,Granivore,12,"30.10,71.70",Agri-Rural,Saleem2024
+186,Bay-backed Shrike,خلیجی پیٹھ والا شrike,Lanius vittatus,Passeriformes,Laniidae,South Punjab,LC,Resident,Carnivore,16,"29.70,71.30",Desert,Saleem2024
+187,Long-tailed Shrike,لمبی دم والا شrike,Lanius schach,Passeriformes,Laniidae,Combined,LC,Resident,Carnivore,22,"30.35,73.39",Agri-Rural,"Sial2024,Bashir2025"
+188,Red-backed Shrike,لال پیٹھ والا شrike,Lanius collurio,Passeriformes,Laniidae,Islamabad,LC,Summer_Breeder,Carnivore,4,"33.43,73.04",Forest,Bashir2025
+189,Isabelline Shrike,زنگاری شrike,Lanius isabellinus,Passeriformes,Laniidae,South Punjab,LC,Winter_Visitor,Carnivore,6,"29.50,71.00",Desert,Saleem2024
+190,Lesser Whitethroat,چھوٹا سفید گلا,Curruca curruca,Passeriformes,Sylviidae,Islamabad,LC,Summer_Breeder,Insectivore,5,"33.72,73.05",Forest,Bashir2025
+191,Common Whitethroat,عام سفید گلا,Curruca communis,Passeriformes,Sylviidae,Islamabad,LC,Summer_Breeder,Insectivore,4,"33.72,73.05",Forest,Bashir2025
+192,Hume's Whitethroat,ہیم سفید گلا,Curruca althaea,Passeriformes,Sylviidae,Islamabad,LC,Summer_Breeder,Insectivore,3,"33.72,73.05",Forest,Bashir2025
+193,Lesser Gray Shrike,چھوٹا سرمئی شrike,Lanius minor,Passeriformes,Laniidae,South Punjab,LC,Summer_Breeder,Carnivore,5,"29.80,71.40",Agri-Rural,Saleem2024
+194,Rufous-tailed Shrike,بھوری دم والا شrike,Lanius phoenicuroides,Passeriformes,Laniidae,South Punjab,LC,Winter_Visitor,Carnivore,7,"29.60,71.20",Desert,Saleem2024
+195,Streak-throated Woodpecker,دھاری دار گلے والا کٹھ پھوڑوا,Picus xanthopygaeus,Piciformes,Picidae,Islamabad,LC,Resident,Insectivore,6,"33.72,73.05",Forest,Bashir2025
+196,Fulvous-breasted Woodpecker,بھورے سینے والا کٹھ پھوڑوا,Dendrocopos macei,Piciformes,Picidae,South Punjab,LC,Resident,Insectivore,8,"30.10,71.50",Forest,Saleem2024
+197,Indian Pygmy Woodpecker,بھارتی پگمی کٹھ پھوڑوا,Yungipicus nanus,Piciformes,Picidae,South Punjab,LC,Resident,Insectivore,9,"30.00,71.60",Forest,Saleem2024
+198,Cetti's Warbler,سیٹی واربلر,Cettia cetti,Passeriformes,Scotocercidae,South Punjab,LC,Resident,Insectivore,4,"30.10,71.40",Wetland,Saleem2024
+199,Scaly Thrush,چتکبرا تھرش,Zoothera dauma,Passeriformes,Turdidae,Islamabad,LC,Winter_Visitor,Omnivore,3,"33.72,73.05",Forest,Bashir2025
+200,Black-throated Thrush,کالے گلے والا تھرش,Turdus atrogularis,Passeriformes,Turdidae,Islamabad,LC,Winter_Visitor,Omnivore,4,"33.72,73.05",Forest,Bashir2025
+201,Asian Brown Flycatcher,ایشیائی بھورا فلائی کیچر,Muscicapa dauurica,Passeriformes,Muscicapidae,Islamabad,LC,Summer_Breeder,Insectivore,6,"33.72,73.05",Forest,Bashir2025
+202,Black Redstart,کالا ریڈ اسٹارٹ,Phoenicurus ochruros,Passeriformes,Muscicapidae,Islamabad,LC,Winter_Visitor,Insectivore,8,"33.75,73.05",Forest,Bashir2025
+203,Siberian Stonechat,سائبیریائی پتھر چٹ,Saxicola maurus,Passeriformes,Muscicapidae,South Punjab,LC,Winter_Visitor,Insectivore,11,"30.00,71.50",Agri-Rural,Saleem2024
+204,Rufous-tailed Rock Thrush,بھوری دم والا چٹان تھرش,Monticola saxatilis,Passeriformes,Muscicapidae,Islamabad,LC,Summer_Breeder,Insectivore,5,"33.72,73.05",Forest,Bashir2025
+205,White-throated Bush Chat,سفید گلے والا بش چیٹ,Saxicola insignis,Passeriformes,Muscicapidae,South Punjab,LC,Winter_Visitor,Insectivore,4,"29.80,71.20",Desert,Saleem2024
+206,Hill Prinia,پہاڑی پرینیا,Prinia crinigera,Passeriformes,Cisticolidae,Islamabad,LC,Resident,Insectivore,7,"33.72,73.05",Forest,Bashir2025
+207,Grey-breasted Prinia,سرمئی سینے والی پرینیا,Prinia hodgsonii,Passeriformes,Cisticolidae,South Punjab,LC,Resident,Insectivore,9,"30.05,71.55",Agri-Rural,Saleem2024
+208,Ashy Prinia,سرمئی پرینیا,Prinia socialis,Passeriformes,Cisticolidae,South Punjab,LC,Resident,Insectivore,12,"30.10,71.60",Agri-Rural,Saleem2024
+209,Hume's Leaf Warbler,ہیم پتہ واربلر,Phylloscopus humei,Passeriformes,Phylloscopidae,Islamabad,LC,Winter_Visitor,Insectivore,10,"33.72,73.05",Forest,Bashir2025
+210,Two-barred Greenish Warbler,دو دھاری سبزش واربلر,Phylloscopus plumbeitarsus,Passeriformes,Phylloscopidae,Islamabad,LC,Summer_Breeder,Insectivore,4,"33.72,73.05",Forest,Bashir2025
+211,Black-faced Warbler,کالے چہرے والا واربلر,Abroscopus schisticeps,Passeriformes,Scotocercidae,Islamabad,LC,Summer_Breeder,Insectivore,5,"33.72,73.05",Forest,Bashir2025
+212,Eurasian Wren,یورپی رین,Troglodytes troglodytes,Passeriformes,Troglodytidae,Islamabad,LC,Winter_Visitor,Insectivore,6,"33.72,73.05",Forest,Bashir2025
+213,Goldcrest,سنہرا تاج,Regulus regulus,Passeriformes,Regulidae,Islamabad,LC,Winter_Visitor,Insectivore,4,"33.72,73.05",Forest,Bashir2025
+214,Bar-tailed Treecreeper,دم داری دار درخت چڑھنے والا,Certhia himalayana,Passeriformes,Certhiidae,Islamabad,LC,Resident,Insectivore,5,"33.72,73.05",Forest,Bashir2025
+215,Wallcreeper,دیوار چڑھنے والا,Tichodroma muraria,Passeriformes,Tichodromidae,Islamabad,LC,Winter_Visitor,Insectivore,3,"33.75,73.05",Forest,Bashir2025
+216,Blue-capped Rock Thrush,نیلی ٹوپی والا چٹان تھرش,Monticola cinclorhyncha,Passeriformes,Muscicapidae,Islamabad,LC,Summer_Breeder,Insectivore,4,"33.72,73.05",Forest,Bashir2025
+217,Himalayan Rubythroat,ہمالیائی روبی تھروٹ,Calliope pectoralis,Passeriformes,Muscicapidae,Islamabad,LC,Summer_Breeder,Insectivore,3,"33.72,73.05",Forest,Bashir2025
+218,Bluethroat,نیلے گلے والا,Luscinia svecica,Passeriformes,Muscicapidae,Islamabad,LC,Winter_Visitor,Insectivore,4,"33.68,73.12",Wetland,Bashir2025
+219,Ferruginous Duck,زنگاری بطخ,Aythya nyroca,Anseriformes,Anatidae,Islamabad,NT,Winter_Visitor,Omnivore,3,"33.68,73.12",Wetland,Bashir2025
+220,Eurasian Teal,یورپی چوٹی,Anas crecca,Anseriformes,Anatidae,Islamabad,LC,Winter_Visitor,Omnivore,8,"33.68,73.12",Wetland,Bashir2025
+221,Northern Pintail,شمالی لمبی دم,Anas acuta,Anseriformes,Anatidae,Islamabad,LC,Winter_Visitor,Omnivore,5,"33.68,73.12",Wetland,Bashir2025
+222,Gadwall,گیڈ وال,Mareca strepera,Anseriformes,Anatidae,Islamabad,LC,Winter_Visitor,Omnivore,4,"33.68,73.12",Wetland,Bashir2025
+223,Eurasian Coot,یورپی کوٹ,Fulica atra,Gruiformes,Rallidae,Islamabad,LC,Winter_Visitor,Omnivore,12,"33.68,73.12",Wetland,Bashir2025
+224,Great Crested Grebe,بڑا کریسٹڈ ڈبکا,Podiceps cristatus,Podicipediformes,Podicipedidae,Islamabad,LC,Winter_Visitor,Piscivore,6,"33.68,73.12",Wetland,Bashir2025
+225,Indian Cormorant,بھارتی جل بوز,Phalacrocorax fuscicollis,Suliformes,Phalacrocoracidae,South Punjab,LC,Resident,Piscivore,14,"30.10,71.40",Wetland,Saleem2024
+226,Grey Plover,سرمئی پلور,Pluvialis squatarola,Charadriiformes,Charadriidae,Islamabad,LC,Winter_Visitor,Carnivore,3,"33.68,73.12",Wetland,Bashir2025
+227,European Golden Plover,یورپی سنہرا پلور,Pluvialis apricaria,Charadriiformes,Charadriidae,Islamabad,LC,Winter_Visitor,Carnivore,2,"33.68,73.12",Wetland,Bashir2025
+228,Sociable Lapwing,اجتماعی ٹٹیہری,Vanellus gregarius,Charadriiformes,Charadriidae,South Punjab,CR,Winter_Visitor,Insectivore,1,"29.50,71.00",Wetland,Saleem2024
+229,Sanderling,ریت چلنے والا,Calidris alba,Charadriiformes,Scolopacidae,South Punjab,LC,Winter_Visitor,Carnivore,4,"24.86,67.03",Wetland,Saleem2024
+230,Curlew Sandpiper,کرلیو سینڈپائپر,Calidris ferruginea,Charadriiformes,Scolopacidae,Islamabad,LC,Winter_Visitor,Carnivore,2,"33.68,73.12",Wetland,Bashir2025
+231,Dunlin,ڈن لن,Calidris alpina,Charadriiformes,Scolopacidae,Islamabad,LC,Winter_Visitor,Carnivore,2,"33.68,73.12",Wetland,Bashir2025
+232,Bar-tailed Godwit,دم داری دار گڈوٹ,Limosa lapponica,Charadriiformes,Scolopacidae,South Punjab,NT,Winter_Visitor,Carnivore,3,"24.86,67.03",Wetland,Saleem2024
+233,Spotted Redshank,چتکبرا ریڈ شینک,Tringa erythropus,Charadriiformes,Scolopacidae,Islamabad,LC,Winter_Visitor,Carnivore,2,"33.68,73.12",Wetland,Bashir2025
+234,Marsh Sandpiper,دلدلی سینڈپائپر,Tringa stagnatilis,Charadriiformes,Scolopacidae,Islamabad,LC,Winter_Visitor,Carnivore,3,"33.68,73.12",Wetland,Bashir2025
+235,Terek Sandpiper,ٹیرک سینڈپائپر,Xenus cinereus,Charadriiformes,Scolopacidae,South Punjab,LC,Winter_Visitor,Carnivore,2,"24.86,67.03",Wetland,Saleem2024
+236,Caspian Tern,کیسپین ٹرن,Hydroprogne caspia,Charadriiformes,Laridae,South Punjab,LC,Summer_Breeder,Piscivore,5,"30.10,71.40",Wetland,Saleem2024
+237,Lesser Crested Tern,چھوٹا کریسٹڈ ٹرن,Thalasseus bengalensis,Charadriiformes,Laridae,South Punjab,LC,Summer_Breeder,Piscivore,4,"24.86,67.03",Wetland,Saleem2024
+238,Caspian Gull,کیسپین گل,Larus cachinnans,Charadriiformes,Laridae,South Punjab,LC,Winter_Visitor,Scavenger,3,"30.00,71.50",Wetland,Saleem2024
+239,Slender-billed Gull,باریک چونچ والی گل,Chroicocephalus genei,Charadriiformes,Laridae,South Punjab,LC,Winter_Visitor,Omnivore,3,"24.86,67.03",Wetland,Saleem2024
+240,Black-legged Kittiwake,کالے ٹانگوں والا,Rissa tridactyla,Charadriiformes,Laridae,South Punjab,LC,Winter_Visitor,Piscivore,1,"24.86,67.03",Wetland,Saleem2024
+241,White Stork,سفید سارس,Ciconia ciconia,Ciconiiformes,Ciconiidae,Islamabad,LC,Winter_Visitor,Carnivore,2,"33.68,73.12",Wetland,Bashir2025
+242,Eurasian Spoonbill,چمچہ چونچ والا,Platalea leucorodia,Pelecaniformes,Threskiornithidae,Islamabad,LC,Winter_Visitor,Carnivore,3,"33.68,73.12",Wetland,Bashir2025
+243,Black Bittern,کالا بٹیرن,Ixobrychus flavicollis,Pelecaniformes,Ardeidae,South Punjab,LC,Resident,Piscivore,4,"30.05,71.45",Wetland,Saleem2024
+244,Cinnamon Bittern,دارچینی بٹیرن,Ixobrychus cinnamomeus,Pelecaniformes,Ardeidae,South Punjab,LC,Resident,Piscivore,3,"30.10,71.40",Wetland,Saleem2024
+245,Yellow Bittern,پیلا بٹیرن,Ixobrychus sinensis,Pelecaniformes,Ardeidae,South Punjab,LC,Resident,Piscivore,5,"30.00,71.50",Wetland,Saleem2024
+246,Great Bittern,بڑا بٹیرن,Botaurus stellaris,Pelecaniformes,Ardeidae,Islamabad,LC,Winter_Visitor,Carnivore,1,"33.68,73.12",Wetland,Bashir2025
+247,Yellow-legged Gull,پیلی ٹانگوں والی گل,Larus michahellis,Charadriiformes,Laridae,South Punjab,LC,Winter_Visitor,Scavenger,2,"24.86,67.03",Wetland,Saleem2024
+248,Lesser Black-backed Gull,چھوٹی کالی پیٹھ والی گل,Larus fuscus,Charadriiformes,Laridae,South Punjab,LC,Winter_Visitor,Scavenger,2,"24.86,67.03",Wetland,Saleem2024
+249,Heuglin's Gull,ہیوگلن گل,Larus heuglini,Charadriiformes,Laridae,South Punjab,LC,Winter_Visitor,Scavenger,1,"24.86,67.03",Wetland,Saleem2024
+250,Steppe Gull,سٹیپی گل,Larus barabensis,Charadriiformes,Laridae,South Punjab,LC,Winter_Visitor,Scavenger,2,"29.50,71.00",Wetland,Saleem2024
+251,Black-necked Grebe,کالے گلے والا ڈبکا,Podiceps nigricollis,Podicipediformes,Podicipedidae,Islamabad,LC,Winter_Visitor,Piscivore,4,"33.68,73.12",Wetland,Bashir2025
+252,Red-necked Grebe,لال گلے والا ڈبکا,Podiceps grisegena,Podicipediformes,Podicipedidae,Islamabad,LC,Winter_Visitor,Piscivore,2,"33.68,73.12",Wetland,Bashir2025
+253,Smew,سمیو بطخ,Mergellus albellus,Anseriformes,Anatidae,Islamabad,LC,Winter_Visitor,Piscivore,1,"33.68,73.12",Wetland,Bashir2025
+254,Red-breasted Merganser,لال سینے والا مرگنسر,Mergus serrator,Anseriformes,Anatidae,South Punjab,LC,Winter_Visitor,Piscivore,2,"30.10,71.40",Wetland,Saleem2024
+255,Common Merganser,عام مرگنسر,Mergus merganser,Anseriformes,Anatidae,Islamabad,LC,Winter_Visitor,Piscivore,1,"33.68,73.12",Wetland,Bashir2025
+256,White-headed Duck,سفید سر والی بطخ,Oxyura leucocephala,Anseriformes,Anatidae,South Punjab,EN,Winter_Visitor,Omnivore,1,"29.50,71.00",Wetland,Saleem2024
+257,Marbled Duck,پتھرے نقش والی بطخ,Marmaronetta angustirostris,Anseriformes,Anatidae,South Punjab,NT,Winter_Visitor,Omnivore,1,"29.40,71.20",Wetland,Saleem2024
+258,Falcated Duck,فالکے والی بطخ,Mareca falcata,Anseriformes,Anatidae,Islamabad,LC,Winter_Visitor,Omnivore,2,"33.68,73.12",Wetland,Bashir2025
+259,Red-crested Pochard,سرخ کریسٹ پوچھارڈ,Netta rufina,Anseriformes,Anatidae,Islamabad,LC,Winter_Visitor,Omnivore,1,"33.68,73.12",Wetland,Bashir2025
+260,Common Crane,عام کرین,Grus grus,Gruiformes,Gruidae,Islamabad,LC,Winter_Visitor,Omnivore,3,"33.68,73.12",Wetland,Bashir2025
+261,Purple Heron,جامنی بگلا,Ardea purpurea,Pelecaniformes,Ardeidae,South Punjab,LC,Resident,Piscivore,6,"30.10,71.40",Wetland,Saleem2024
